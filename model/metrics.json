@@ -1,0 +1,54 @@
+{
+  "best_model": "Gradient boosting",
+  "rows": {
+    "total": 19762,
+    "train": 15828,
+    "test": 3934
+  },
+  "cross_validation": {
+    "Median price (baseline)": {
+      "mae_lakh": 4.051,
+      "median_error_pct": 40.5,
+      "r2": -0.068
+    },
+    "Linear regression, no brand": {
+      "mae_lakh": 2.624,
+      "median_error_pct": 29.4,
+      "r2": 0.668
+    },
+    "Ridge on log price": {
+      "mae_lakh": 1.151,
+      "median_error_pct": 11.8,
+      "r2": 0.888
+    },
+    "Random forest": {
+      "mae_lakh": 0.997,
+      "median_error_pct": 10.5,
+      "r2": 0.917
+    },
+    "Gradient boosting": {
+      "mae_lakh": 0.932,
+      "median_error_pct": 10.2,
+      "r2": 0.928
+    },
+    "Gradient boosting, tuned": {
+      "mae_lakh": 0.938,
+      "median_error_pct": 10.3,
+      "r2": 0.928
+    }
+  },
+  "test": {
+    "mae_lakh": 0.906,
+    "median_error_pct": 10.3,
+    "r2": 0.926
+  },
+  "test_baseline": {
+    "mae_lakh": 3.799,
+    "median_error_pct": 41.1,
+    "r2": -0.066
+  },
+  "range_low": 0.8136,
+  "range_high": 1.231,
+  "test_range_coverage_pct": 80.3,
+  "scikit_learn": "1.7.2"
+}
